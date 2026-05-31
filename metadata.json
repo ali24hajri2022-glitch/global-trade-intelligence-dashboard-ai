@@ -1,0 +1,6 @@
+{
+  "name": "Global Trade Analytics Dashboard",
+  "description": "An executive-level interactive international trade analytics dashboard designed for performance monitoring, import/export comparisons, trend mapping, company analysis, port tracking, and risk assessment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
